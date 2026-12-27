@@ -223,8 +223,3 @@ See the [LICENSE](LICENSE) file for details.
 Built to make text comparison simpler.
 
 If you find TextCompare+ useful, consider giving the repository a star on GitHub.
-
-```
-`
-
-```
