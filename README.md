@@ -61,9 +61,11 @@ Experience TextCompare+ directly in your browser:
 
 ### Main Interface
 
+![alt text](assets/screenshots/textcompare-main-interface.png)
+
 ### Comparison Results
 
----
+## ![alt text](assets/screenshots/textcompare-comparison-results.png)
 
 ## How to Use
 
@@ -221,3 +223,8 @@ See the [LICENSE](LICENSE) file for details.
 Built to make text comparison simpler.
 
 If you find TextCompare+ useful, consider giving the repository a star on GitHub.
+
+```
+`
+
+```
